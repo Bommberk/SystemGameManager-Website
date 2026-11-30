@@ -17,18 +17,15 @@ require __DIR__ . '/header.php';
         </div>
         <p class="hero-meta">Windows 10 / 11 <span>·</span> Version <?= escape($config['version']) ?></p>
     </div>
-    <div class="app-preview" aria-label="Overview of SystemGameManager features">
-        <div class="preview-top"><span class="preview-title"><span class="status-dot"></span> SYSTEM GAME MANAGER</span><span class="window-dots" aria-hidden="true">● ● ●</span></div>
-        <div class="preview-body">
-            <div class="preview-heading"><div><p class="preview-kicker">SYSTEM &amp; GAME MANAGER</p><h2>Game Manager</h2></div><span class="preview-label">Overview</span></div>
-            <h3 class="preview-section-title">Launchers</h3>
-            <div class="preview-launchers"><span>Steam</span><span>Epic Games</span><span>GOG Galaxy</span></div>
-            <h3 class="preview-section-title">Audio settings</h3>
-            <div class="preview-audio"><div><strong>Select games</strong><div class="preview-search">⌕ <span>Search your games</span></div></div><div><strong>Audio output</strong><span>Music volume</span><span>Game volume</span></div></div>
-            <p class="preview-caption">Illustration of the Game Manager</p>
-        </div>
-    </div>
+    <button class="app-preview-trigger" type="button" aria-label="Screenshot der System Game Manager App vergrößern">
+        <img class="app-preview" src="assets/images/app-preview.png" alt="Screenshot der System Game Manager App mit Spielebibliothek und Audioeinstellungen">
+    </button>
 </section>
+
+<dialog class="image-viewer" aria-label="Vergrößerte App-Vorschau">
+    <button class="image-viewer-close" type="button">Schließen <span aria-hidden="true">&times;</span></button>
+    <img src="assets/images/app-preview.png" alt="System Game Manager mit Spielebibliothek und Audioeinstellungen">
+</dialog>
 
 <section class="info-strip" aria-label="Release and system information">
     <div><span>Current version</span><strong>v<?= escape($config['version']) ?></strong></div>

@@ -6,5 +6,6 @@
         <a href="<?= escape($config['github_url']) ?>">View on GitHub ↗</a>
     </div>
 </footer>
+<script src="<?= escape($base) ?>assets/script/script.js" defer></script>
 </body>
 </html>
