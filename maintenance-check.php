@@ -15,7 +15,6 @@ const PAGE_DEVELOPMENT_STATUS = [
     'download' => true,
 ];
 
-$config = require_once __DIR__ . '/downloadconfig.php';
 $currentPage = isset($page) ? $page : 'download';
 $isInDevelopment = $DEVELOPMENT_MODE_ENABLED && (PAGE_DEVELOPMENT_STATUS[$currentPage] ?? false);
 
@@ -23,3 +22,5 @@ if ($isInDevelopment) {
     require __DIR__ . '/maintenance.php';
     exit;
 }
+
+$config = require_once __DIR__ . '/downloadconfig.php';

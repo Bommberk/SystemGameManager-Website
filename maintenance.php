@@ -1,5 +1,5 @@
 <?php
-http_response_code(503);
+http_response_code(200);
 
 $scriptDirectory = trim(dirname(str_replace('\\', '/', $_SERVER['SCRIPT_NAME'] ?? '/')), '/.');
 $assetPrefix = in_array(basename($scriptDirectory), ['installation', 'changelog'], true) ? '../' : '';
