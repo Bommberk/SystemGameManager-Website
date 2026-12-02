@@ -1,5 +1,5 @@
 <?php
-http_response_code(503);
+http_response_code(200);
 
 $scriptDirectory = trim(dirname(str_replace('\\', '/', $_SERVER['SCRIPT_NAME'] ?? '/')), '/.');
 $assetPrefix = in_array(basename($scriptDirectory), ['installation', 'changelog'], true) ? '../' : '';
@@ -9,7 +9,7 @@ $assetPrefix = in_array(basename($scriptDirectory), ['installation', 'changelog'
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="robots" content="noindex, nofollow">
+    <meta name="robots" content="index, follow">
     <meta name="description" content="Die Website von SystemGameManager befindet sich noch in Entwicklung.">
     <title>Website in Entwicklung | SystemGameManager</title>
     <link rel="stylesheet" href="<?= htmlspecialchars($assetPrefix, ENT_QUOTES, 'UTF-8') ?>assets/css/main.css">
